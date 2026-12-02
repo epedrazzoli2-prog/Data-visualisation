@@ -9,9 +9,9 @@
 | :--- | :--- | :--- | :--- |
 | Gemini (Hydrogen) | Find | Asking AI where to look for data | Allowed: verify each source first |
 | Gemini (Hydrogen) | Clean | Suggesting cleaning steps | Allowed: check before and after |
-| Gemini (Hydrogen) | Analyze | Propose alternatives | Encouraged: I choose and justify |
-| Gemini (Hydrogen) | Visualize | Proposing chart types | Encouraged: I choose and justify |
-| Gemini (Hydrogen) | Present | Fixing grammar and making my English text clearer | Encouraged: the content stays mine |
+| Gemini (Hydrogen) | Analyze | Propose alternatives | Encouraged |
+| Gemini (Hydrogen) | Visualize | Proposing chart types | Encouraged |
+| Gemini (Hydrogen) | Present | Fixing grammar and making my English text clearer | Encouraged |
 
 I do not plan to use AI for other tasks. If my plan changes, I declare what I really do in the Generative AI Usage appendix of my project work.
 
