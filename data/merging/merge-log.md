@@ -1,4 +1,4 @@
-# Merge log
+# The dataset and the jey
 
 - **Executed in:** `merge_data.ipynb`
 - **Raw/cleaned input files (kept untouched):**
@@ -7,15 +7,15 @@
 - **Merged output file:** `flussi-impianti-merged.csv` (**72 rows**`)
 - **Join key:** `Codice ISTAT` (left) = `CODICE_ISTAT` (right)
 
-## 1. Counts after initial merge (left join)
+## 1. Counts after the merge
 - **Matches (`both`):** 13 municipalities.
 - **Rows without a match (`left_only`):** 59 municipalities (present in the tourism dataset, absent from the ski lift dataset).
 - **Rows from right table without a match (`right_only`):** 0 municipalities.
 - **Unmatched ISTAT codes (`left_only`):** 59 municipalities.
  
-## 2. Corrections applied and reasons
+## 2. The corrections
 - For the 59 unmatched municipalities, `NaN` values in the lift count column (`size`) were replaced with `0`, because these municipalities have zero operational ski lifts.
 
-## 3. Final counts after corrections
+## 3. The counts after corrections
 - **Total rows in `flussi-impianti-merged.csv`:** 72 municipalities.
 - **Remaining unmatched records:** 0 unexplained mismatches.
