@@ -14,7 +14,7 @@
 - **Unmatched ISTAT codes (`left_only`):** 59 municipalities.
  
 ## 2. Corrections applied and reasons
--For the 59 unmatched municipalities, `NaN` values in the lift count column (`size`) were replaced with `0`, because these municipalities have zero operational ski lifts.
+- For the 59 unmatched municipalities, `NaN` values in the lift count column (`size`) were replaced with `0`, because these municipalities have zero operational ski lifts.
 
 ## 3. Final counts after corrections
 - **Total rows in `flussi-impianti-merged.csv`:** 72 municipalities.
