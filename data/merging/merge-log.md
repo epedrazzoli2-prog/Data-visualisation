@@ -1,4 +1,4 @@
-# The dataset and the jey
+# The dataset and the key
 
 - **Executed in:** `merge_data.ipynb`
 - **Raw/cleaned input files (kept untouched):**
